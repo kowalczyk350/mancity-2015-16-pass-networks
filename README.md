@@ -1,5 +1,5 @@
 Manchester City 2015/16 – Analiza sieci podań (Pass Networks)
-
+![Manchester City Pass Networks](mancity_pass_networks_grid.png)
 
 Opis projektu
 
